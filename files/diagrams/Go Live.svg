@@ -1,0 +1,768 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="1114" height="1578px" viewBox="-16, -16, 1114, 1578" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xml="http://www.w3.org/XML/1998/namespace" version="1.1">
+  <defs>
+    <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow5b7b12e6-964c-4e90-9708-1c5412fec622">
+      <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+    </marker>
+  </defs>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 0, 0)" id="gfx-00e2ece0-c558-4eaa-b051-371970027f1e" display="block" class="djs-element djs-shape" data-element-id="00e2ece0-c558-4eaa-b051-371970027f1e">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="1079" height="801" opacity="0" fill-opacity="0" style="fill:transparent;" />
+          <path d="M1079 1 L1 1 L1 801 L1079 801 z M50 1 L50 801" stroke-width="1px" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+      <svg width="50" height="801" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 801)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="383.1855" y="28.25">Go Live</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 0, 867)" id="gfx-fe0fdf40-d0a3-40d7-8666-b426da686ec8" display="block" class="djs-element djs-shape" data-element-id="fe0fdf40-d0a3-40d7-8666-b426da686ec8">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="800" height="549" opacity="0" fill-opacity="0" style="fill:transparent;" />
+          <path d="M800 0 L1 0 L1 549 L800 549 z M50 0 L50 549" stroke-width="1px" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+      <svg width="50" height="549" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 549)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="201.6924" y="28.25">SP: Realizar migração de dados</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 50, 0)" id="gfx-480a4202-b914-45ac-9b10-5b6a12f3f293" display="block" class="djs-element djs-shape" data-element-id="480a4202-b914-45ac-9b10-5b6a12f3f293">
+      <g class="djs-visual">
+        <path d="M1029 0 L0 0 L0 280 L1029 280 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1029" height="280" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="280" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 280)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="117.5544" y="18.25">Funcional</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 50, 280)" id="gfx-225e0e66-8a92-460b-8911-f39ebee33a7d" display="block" class="djs-element djs-shape" data-element-id="225e0e66-8a92-460b-8911-f39ebee33a7d">
+      <g class="djs-visual">
+        <path d="M1029 0 L0 0 L0 231 L1029 231 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1029" height="231" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="231" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 231)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="80.61945" y="18.25">Desenvolvedor</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 50, 511)" id="gfx-b7bf7176-f18e-420e-a212-532334f89996" display="block" class="djs-element djs-shape" data-element-id="b7bf7176-f18e-420e-a212-532334f89996">
+      <g class="djs-visual">
+        <path d="M1029 0 L0 0 L0 290 L1029 290 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1029" height="290" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="290" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 290)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="79.14365" y="18.25">Arquitetos (Soluções e CPQ)</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 50, 867)" id="gfx-6137aeda-d026-4e50-8cbe-665dda8e5b37" display="block" class="djs-element djs-shape" data-element-id="6137aeda-d026-4e50-8cbe-665dda8e5b37">
+      <g class="djs-visual">
+        <path d="M750 0 L0 0 L0 283 L750 283 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="750" height="283" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="283" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 283)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="119.324" y="18.25">Arquiteto</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 50, 1150)" id="gfx-f44bef5e-1a0d-49ff-b8a3-19e82f3de51a" display="block" class="djs-element djs-shape" data-element-id="f44bef5e-1a0d-49ff-b8a3-19e82f3de51a">
+      <g class="djs-visual">
+        <path d="M750 0 L0 0 L0 266 L750 266 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="750" height="266" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="266" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 266)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="98.11945" y="18.25">Desenvolvedor</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 605, 537)" id="gfx-74b04a3e-821a-4f3b-9af2-618ee52fbe4a" display="block" class="djs-element djs-shape" data-element-id="74b04a3e-821a-4f3b-9af2-618ee52fbe4a">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="100" height="80" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="100" height="76" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="7.807861" y="30.25">Ativar integrações</tspan>
+          <tspan x="22.49849" y="43.25">(nativa) em </tspan>
+          <tspan x="27.52326" y="56.25">produção</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 605, 370)" id="gfx-d2ad757d-745e-4d3e-a311-138e1291d913" display="block" class="djs-element djs-shape" data-element-id="d2ad757d-745e-4d3e-a311-138e1291d913">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="100" height="80" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="100" height="76" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="7.807861" y="30.25">Ativar integrações</tspan>
+          <tspan x="13.02191" y="43.25">(personalizada) </tspan>
+          <tspan x="18.71822" y="56.25">em produção</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 170, 120)" id="gfx-21d79367-57a1-4a25-8c4f-d56fba95d13c" display="block" class="djs-element djs-shape" data-element-id="21d79367-57a1-4a25-8c4f-d56fba95d13c">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="100" height="80" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="100" height="76" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="10.92438" y="36.75">Realizar limpeza </tspan>
+          <tspan x="29.64675" y="49.75">da conta</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 430, 1005)" id="gfx-af4d625a-6d59-40cf-9064-5350c5d91ecc" display="block" class="djs-element djs-shape" data-element-id="af4d625a-6d59-40cf-9064-5350c5d91ecc">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="100" height="80" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="100" height="76" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="24.5001" y="30.25">Preparar e </tspan>
+          <tspan x="6.158859" y="43.25">importar planilhas </tspan>
+          <tspan x="38.36106" y="56.25">Excel</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 430, 1170)" id="gfx-9eb86fe5-a21b-4f57-983e-9b389f891ae3" display="block" class="djs-element djs-shape" data-element-id="9eb86fe5-a21b-4f57-983e-9b389f891ae3">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="100" height="80" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="100" height="76" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="5.585846" y="36.75">Executar migração </tspan>
+          <tspan x="34.20226" y="49.75">via API</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 170, 1005)" id="gfx-7733d330-dc1a-4c77-8f40-e08589ffc7c3" display="block" class="djs-element djs-shape" data-element-id="7733d330-dc1a-4c77-8f40-e08589ffc7c3">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="100" height="80" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="100" height="76" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="7.102615" y="36.75">Definir método de</tspan>
+          <tspan x="28.19998" y="49.75">migração</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 867, 370)" id="gfx-579f7cfb-bf49-4424-8c23-2acef66baab5" display="block" class="djs-element djs-shape" data-element-id="579f7cfb-bf49-4424-8c23-2acef66baab5">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="100" height="80" rx="5" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g>
+            <g transform="translate(42, 64)">
+              <rect x="0" y="0" width="15" height="15" stroke-width="2px" style="fill:#ECEFFF;stroke:#03689A;" />
+              <path d="M7.5 3 L7.5 12 M3 7.5 L12 7.5" stroke-width="3px" style="fill:#ECEFFF;stroke:#03689A;" />
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 878, 456)" id="gfx-45d83150-e6b5-4a6a-84ff-b551269a51e5" display="block" class="djs-element djs-shape" data-element-id="45d83150-e6b5-4a6a-84ff-b551269a51e5">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="49" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="44" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="25.52571" y="14.75">Realizar </tspan>
+            <tspan x="14.38715" y="27.75">migração de </tspan>
+            <tspan x="30.68012" y="40.75">dados</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 95, 145)" id="gfx-68544276-400e-4514-ac31-bcaefdb80502" display="block" class="djs-element djs-shape" data-element-id="68544276-400e-4514-ac31-bcaefdb80502">
+      <g class="djs-visual">
+        <g>
+          <g transform="translate(-8.90625, -8.90625) scale(1.5)">
+            <path d="M16 25.2 C10.9 25.2 6.8 21.1 6.8 16 C6.8 10.9 10.9 6.8 16 6.8 C21.1 6.8 25.2 10.9 25.2 16 C25.2 21.1 21.1 25.2 16 25.2 L16 25.2 z" style="fill:#E6FF97;" />
+            <path d="M15.9 7 C20.9 7 24.9 11 24.9 16 C24.9 21 20.9 25 15.9 25 C10.9 25 6.9 21 6.9 16 C6.9 11 10.9 7 15.9 7 M15.9 6 C10.4 6 5.9 10.5 5.9 16 C5.9 21.5 10.4 26 15.9 26 C21.4 26 25.9 21.5 25.9 16 C25.9 10.5 21.4 6 15.9 6 z" stroke-width="0.2px" class="" style="fill:#62A716;stroke:#62A716;" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 82, 1027)" id="gfx-3548d67f-44a4-4514-b336-536cd94ce353" display="block" class="djs-element djs-shape" data-element-id="3548d67f-44a4-4514-b336-536cd94ce353">
+      <g class="djs-visual">
+        <g>
+          <g transform="translate(-10.6875, -10.6875) scale(1.8)">
+            <path d="M16 25.2 C10.9 25.2 6.8 21.1 6.8 16 C6.8 10.9 10.9 6.8 16 6.8 C21.1 6.8 25.2 10.9 25.2 16 C25.2 21.1 21.1 25.2 16 25.2 L16 25.2 z" style="fill:#E6FF97;" />
+            <path d="M15.9 7 C20.9 7 24.9 11 24.9 16 C24.9 21 20.9 25 15.9 25 C10.9 25 6.9 21 6.9 16 C6.9 11 10.9 7 15.9 7 M15.9 6 C10.4 6 5.9 10.5 5.9 16 C5.9 21.5 10.4 26 15.9 26 C21.4 26 25.9 21.5 25.9 16 C25.9 10.5 21.4 6 15.9 6 z" stroke-width="0.2px" class="" style="fill:#62A716;stroke:#62A716;" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 64, 1070)" id="gfx-bb8a6c67-fdac-46c1-9b76-051231eb640e" display="block" class="djs-element djs-shape" data-element-id="bb8a6c67-fdac-46c1-9b76-051231eb640e">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="36" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="31" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="14.1927" y="14.75">Migração de </tspan>
+            <tspan x="10.65617" y="27.75">Dados Iniciada</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 1018, 392)" id="gfx-37371e60-4c38-489a-ac2b-ed660d36d433" display="block" class="djs-element djs-shape" data-element-id="37371e60-4c38-489a-ac2b-ed660d36d433">
+      <g class="djs-visual">
+        <g>
+          <g transform="translate(-10.6875, -10.6875) scale(1.8)">
+            <path d="M16 25.2 A9.2 9.2 0 1 1 25.2 16 A9.2 9.2 0 0 1 16 25.2 z" style="fill:#EEAAAA;" />
+            <path d="M16 7.5 A8.5 8.5 0 1 1 7.5 16 A8.5 8.5 0 0 1 16 7.5 M16 6 A10 10 0 1 0 26 16 A10 10 0 0 0 16 6 z" stroke-width="0.4px" class="" style="fill:#990000;stroke:#990000;" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 992, 435)" id="gfx-6858c146-ccf5-402d-aef7-c04a34fd186e" display="block" class="djs-element djs-shape" data-element-id="6858c146-ccf5-402d-aef7-c04a34fd186e">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="36" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="31" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="26.23093" y="14.75">Go Live </tspan>
+            <tspan x="22.43253" y="27.75">finalizado</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 692, 1192)" id="gfx-169befc3-8ab4-413b-9995-313160e6d1cc" display="block" class="djs-element djs-shape" data-element-id="169befc3-8ab4-413b-9995-313160e6d1cc">
+      <g class="djs-visual">
+        <g>
+          <g transform="translate(-10.6875, -10.6875) scale(1.8)">
+            <path d="M16 25.2 A9.2 9.2 0 1 1 25.2 16 A9.2 9.2 0 0 1 16 25.2 z" style="fill:#EEAAAA;" />
+            <path d="M16 7.5 A8.5 8.5 0 1 1 7.5 16 A8.5 8.5 0 0 1 16 7.5 M16 6 A10 10 0 1 0 26 16 A10 10 0 0 0 16 6 z" stroke-width="0.4px" class="" style="fill:#990000;stroke:#990000;" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 668, 1235)" id="gfx-ba4b607b-1efc-435f-9785-f5dd92f53065" display="block" class="djs-element djs-shape" data-element-id="ba4b607b-1efc-435f-9785-f5dd92f53065">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="36" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="31" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="14.1927" y="14.75">Migração de </tspan>
+            <tspan x="28.62924" y="27.75">Dados </tspan>
+            <tspan x="21.73766" y="40.75">Concluída</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 455, 385)" id="gfx-20166691-6dba-4e14-92cd-3ef8b1a84d9f" display="block" class="djs-element djs-shape" data-element-id="20166691-6dba-4e14-92cd-3ef8b1a84d9f">
+      <g class="djs-visual">
+        <g>
+          <path d="M0 25 L25 50 L50 25 L25 0 z" stroke-width="1.8px" class="" style="fill:#FFFFCC;stroke:#A6A61D;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 406, 357)" id="gfx-12001155-0709-49af-a915-05fd50ab9fdb" display="block" class="djs-element djs-shape" data-element-id="12001155-0709-49af-a915-05fd50ab9fdb">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="66" height="44" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="66" height="39" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="21.93147" y="14.75">Tem </tspan>
+            <tspan x="5.81221" y="27.75">integração?</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 775, 390)" id="gfx-f77ac287-88da-4119-8045-658863569446" display="block" class="djs-element djs-shape" data-element-id="f77ac287-88da-4119-8045-658863569446">
+      <g class="djs-visual">
+        <g>
+          <path d="M0 20 L20 40 L40 20 L20 0 z" stroke-width="1.8px" class="" style="fill:#FFFFCC;stroke:#A6A61D;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 325, 1020)" id="gfx-28b883a1-c53b-4fb4-b201-192216f4f23f" display="block" class="djs-element djs-shape" data-element-id="28b883a1-c53b-4fb4-b201-192216f4f23f">
+      <g class="djs-visual">
+        <g>
+          <path d="M0 25 L25 50 L50 25 L25 0 z" stroke-width="1.8px" class="" style="fill:#FFFFCC;stroke:#A6A61D;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 306, 990)" id="gfx-2584a069-28c4-47ec-a774-b42efd68a36d" display="block" class="djs-element djs-shape" data-element-id="2584a069-28c4-47ec-a774-b42efd68a36d">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="30" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="25" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="10.428" y="14.75">Método é API?</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 585, 1185)" id="gfx-3f954005-f4b3-4a9c-8bac-0a7a4ca61cfc" display="block" class="djs-element djs-shape" data-element-id="3f954005-f4b3-4a9c-8bac-0a7a4ca61cfc">
+      <g class="djs-visual">
+        <g>
+          <path d="M0 25 L25 50 L50 25 L25 0 z" stroke-width="1.8px" class="" style="fill:#FFFFCC;stroke:#A6A61D;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 92, 1211)" id="gfx-1472ea95-9397-446f-8d54-f55262411a8b" display="block" class="djs-element djs-shape" data-element-id="1472ea95-9397-446f-8d54-f55262411a8b">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="134" height="53" class="" style="fill:#D5D5D5;" />
+          <path d="M44.66667 0 L0 0 L0 53 L44.66667 53" stroke-width="0.4px" shape-rendering="crispEdges" fill-opacity="0" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+      <svg width="134" height="53" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="17.76847" y="14.75">GAP: A depender do </tspan>
+          <tspan x="6.536606" y="27.75">método, pode influenciar </tspan>
+          <tspan x="10.9858" y="40.75">na arquitetura da conta.</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 199, 1302)" id="gfx-652082e6-1f92-47fb-b860-785b883b9737" display="block" class="djs-element djs-shape" data-element-id="652082e6-1f92-47fb-b860-785b883b9737">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="100" height="60" class="" style="fill:#D5D5D5;" />
+          <path d="M33.33333 0 L0 0 L0 60 L33.33333 60" stroke-width="0.4px" shape-rendering="crispEdges" fill-opacity="0" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+      <svg width="100" height="60" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="9.6539" y="14.75">Solução: Colocar </tspan>
+          <tspan x="9.832802" y="27.75">no mapeamento </tspan>
+          <tspan x="7.714523" y="40.75">to-be/imersão/dis</tspan>
+          <tspan x="34.70006" y="53.75">covery</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 635, 909)" id="gfx-d25a0c7e-0b6d-46c7-b1e1-88a46a9934c9" display="block" class="djs-element djs-shape" data-element-id="d25a0c7e-0b6d-46c7-b1e1-88a46a9934c9">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="33" height="40" class="" style="fill:white;" />
+          <image preserveAspectRatio="none" width="32" height="39" xlink:href="data:image/jpeg;base64,&#xA;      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" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 606, 947)" id="gfx-797f61f9-d45a-4fa2-bd7e-35562f1e8e2c" display="block" class="djs-element djs-shape" data-element-id="797f61f9-d45a-4fa2-bd7e-35562f1e8e2c">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="43" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="38" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="15.68874" y="14.75">Planilhas de </tspan>
+            <tspan x="23.00552" y="27.75">Migração</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-5b7b12e6-964c-4e90-9708-1c5412fec622" display="block" class="djs-element djs-connection" data-element-id="5b7b12e6-964c-4e90-9708-1c5412fec622">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow5b7b12e6-964c-4e90-9708-1c5412fec622#1">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M967 410 L1018 410" marker-end="url(#arrowSecuenceFlow5b7b12e6-964c-4e90-9708-1c5412fec622)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-c38229a7-d506-4a1a-a4ec-6fb248713ef8" display="block" class="djs-element djs-connection" data-element-id="c38229a7-d506-4a1a-a4ec-6fb248713ef8">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowc38229a7-d506-4a1a-a4ec-6fb248713ef8">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M705 577 L789 577 C789 577 795 577 795 571 L795 430" marker-end="url(#arrowSecuenceFlowc38229a7-d506-4a1a-a4ec-6fb248713ef8)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-0ca51e0c-8e20-495d-8898-8ee617cfe72d" display="block" class="djs-element djs-connection" data-element-id="0ca51e0c-8e20-495d-8898-8ee617cfe72d">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow0ca51e0c-8e20-495d-8898-8ee617cfe72d">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M480 385 L480 337 C480 337 480 331 486 331 L789 331 C789 331 795 331 795 337 L795 390" marker-end="url(#arrowSecuenceFlow0ca51e0c-8e20-495d-8898-8ee617cfe72d)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 504, 308)" id="gfx-0a478834-2707-4d84-9e43-cec44c63b72b" display="block" class="djs-element djs-shape" data-element-id="0a478834-2707-4d84-9e43-cec44c63b72b">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="30" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="25" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="left" class="djs-label" style="fill:black;">
+            <tspan x="6" y="14.75">Não</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-754e3c0c-ceed-4d1d-a1bc-cc6f5db3b892" display="block" class="djs-element djs-connection" data-element-id="754e3c0c-ceed-4d1d-a1bc-cc6f5db3b892">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow754e3c0c-ceed-4d1d-a1bc-cc6f5db3b892">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M705 410 L775 410" marker-end="url(#arrowSecuenceFlow754e3c0c-ceed-4d1d-a1bc-cc6f5db3b892)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-37536df6-daf6-4aa7-b25a-9524882fa2fd" display="block" class="djs-element djs-connection" data-element-id="37536df6-daf6-4aa7-b25a-9524882fa2fd">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow37536df6-daf6-4aa7-b25a-9524882fa2fd">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M505 410 L605 410" marker-end="url(#arrowSecuenceFlow37536df6-daf6-4aa7-b25a-9524882fa2fd)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 504, 388)" id="gfx-8240611f-1ce9-4ecb-b966-b76a45dc8ae2" display="block" class="djs-element djs-shape" data-element-id="8240611f-1ce9-4ecb-b966-b76a45dc8ae2">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="109" height="36" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="109" height="31" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="left" class="djs-label" style="fill:black;">
+            <tspan x="6" y="14.75">Sim, Personalizada</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-f4a05666-0719-485e-93b3-893ce2df1d24" display="block" class="djs-element djs-connection" data-element-id="f4a05666-0719-485e-93b3-893ce2df1d24">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowf4a05666-0719-485e-93b3-893ce2df1d24">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M270 160 L364 160 C364 160 370 160 370 166 L370 404 C370 404 370 410 376 410 L455 410" marker-end="url(#arrowSecuenceFlowf4a05666-0719-485e-93b3-893ce2df1d24)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-c17b8424-5f33-40e6-928c-a0d8be147197" display="block" class="djs-element djs-connection" data-element-id="c17b8424-5f33-40e6-928c-a0d8be147197">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowc17b8424-5f33-40e6-928c-a0d8be147197">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M480 435 L480 571 C480 571 480 577 486 577 L605 577" marker-end="url(#arrowSecuenceFlowc17b8424-5f33-40e6-928c-a0d8be147197)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 495, 557)" id="gfx-aea6a55d-38c4-41f5-aa07-ef72bfa61bc1" display="block" class="djs-element djs-shape" data-element-id="aea6a55d-38c4-41f5-aa07-ef72bfa61bc1">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="30" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="25" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="left" class="djs-label" style="fill:black;">
+            <tspan x="6" y="14.75">Sim, Nativa</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-12808e16-964a-414b-84eb-e7d1a99c8a19" display="block" class="djs-element djs-connection" data-element-id="12808e16-964a-414b-84eb-e7d1a99c8a19">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow12808e16-964a-414b-84eb-e7d1a99c8a19">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M125 160 L170 160" marker-end="url(#arrowSecuenceFlow12808e16-964a-414b-84eb-e7d1a99c8a19)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-de5a6a59-0367-4a51-bd4d-53e40834c256" display="block" class="djs-element djs-connection" data-element-id="de5a6a59-0367-4a51-bd4d-53e40834c256">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowde5a6a59-0367-4a51-bd4d-53e40834c256">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M815 410 L867 410" marker-end="url(#arrowSecuenceFlowde5a6a59-0367-4a51-bd4d-53e40834c256)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-d944630d-2bb2-4f89-a330-0cc0a092bb39" display="block" class="djs-element djs-connection" data-element-id="d944630d-2bb2-4f89-a330-0cc0a092bb39">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowd944630d-2bb2-4f89-a330-0cc0a092bb39">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M530 1210 L585 1210" marker-end="url(#arrowSecuenceFlowd944630d-2bb2-4f89-a330-0cc0a092bb39)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-e3ef1ef9-e79e-4b0b-9682-bdb705855f69" display="block" class="djs-element djs-connection" data-element-id="e3ef1ef9-e79e-4b0b-9682-bdb705855f69">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowe3ef1ef9-e79e-4b0b-9682-bdb705855f69">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M375 1045 L430 1045" marker-end="url(#arrowSecuenceFlowe3ef1ef9-e79e-4b0b-9682-bdb705855f69)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 384, 1021)" id="gfx-e06ecef7-baff-4cc6-aa19-2188378d3acd" display="block" class="djs-element djs-shape" data-element-id="e06ecef7-baff-4cc6-aa19-2188378d3acd">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="50" height="30" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="50" height="25" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="left" class="djs-label" style="fill:black;">
+            <tspan x="6" y="14.75">Não</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-ed9d31b8-f573-4065-bc7e-903813144223" display="block" class="djs-element djs-connection" data-element-id="ed9d31b8-f573-4065-bc7e-903813144223">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowed9d31b8-f573-4065-bc7e-903813144223">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M350 1070 L350 1204 C350 1204 350 1210 356 1210 L430 1210" marker-end="url(#arrowSecuenceFlowed9d31b8-f573-4065-bc7e-903813144223)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 376, 1186)" id="gfx-2f708b35-096a-4213-9fa5-75ffe2f8d0ec" display="block" class="djs-element djs-shape" data-element-id="2f708b35-096a-4213-9fa5-75ffe2f8d0ec">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="50" height="30" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="50" height="25" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="left" class="djs-label" style="fill:black;">
+            <tspan x="6" y="14.75">Sim</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-443f1ef4-2b67-4c66-a343-903308c8ab6a" display="block" class="djs-element djs-connection" data-element-id="443f1ef4-2b67-4c66-a343-903308c8ab6a">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow443f1ef4-2b67-4c66-a343-903308c8ab6a">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M270 1045 L325 1045" marker-end="url(#arrowSecuenceFlow443f1ef4-2b67-4c66-a343-903308c8ab6a)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-bde06f47-a543-4362-b22a-3fc0b3256f9f" display="block" class="djs-element djs-connection" data-element-id="bde06f47-a543-4362-b22a-3fc0b3256f9f">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowbde06f47-a543-4362-b22a-3fc0b3256f9f">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M118 1045 L170 1045" marker-end="url(#arrowSecuenceFlowbde06f47-a543-4362-b22a-3fc0b3256f9f)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-9f15435e-354c-49a8-b676-64a3c9aa0e70" display="block" class="djs-element djs-connection" data-element-id="9f15435e-354c-49a8-b676-64a3c9aa0e70">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow9f15435e-354c-49a8-b676-64a3c9aa0e70">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M530 1045 L604 1045 C604 1045 610 1045 610 1051 L610 1185" marker-end="url(#arrowSecuenceFlow9f15435e-354c-49a8-b676-64a3c9aa0e70)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-468e3a8d-eec8-4006-94a3-8eecf8b5cbd7" display="block" class="djs-element djs-connection" data-element-id="468e3a8d-eec8-4006-94a3-8eecf8b5cbd7">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow468e3a8d-eec8-4006-94a3-8eecf8b5cbd7">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M635 1210 L692 1210" marker-end="url(#arrowSecuenceFlow468e3a8d-eec8-4006-94a3-8eecf8b5cbd7)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-4759014a-9701-49af-b7ee-3e79322a528c" display="block" class="djs-element djs-connection" data-element-id="4759014a-9701-49af-b7ee-3e79322a528c">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="5.5" refY="4" orient="auto" markerWidth="10" markerHeight="8" id="arrowAssociation4759014a-9701-49af-b7ee-3e79322a528c">
+              <path d="M0 0 L4.5 4 L0 8" stroke-width="0.7px" stroke-dasharray="0" style="fill:none;stroke:black;" />
+            </marker>
+          </defs>
+          <path d="M188 1085 L188 1225 C188 1225 188 1231 182 1231 L165 1231 C165 1231 159 1231 159 1225 L159 1211" stroke-width="1.5px" stroke-linejoin="round" stroke-dasharray="2 5" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-96f01588-497a-4b32-a048-7f2c35a55114" display="block" class="djs-element djs-connection" data-element-id="96f01588-497a-4b32-a048-7f2c35a55114">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="5.5" refY="4" orient="auto" markerWidth="10" markerHeight="8" id="arrowAssociation96f01588-497a-4b32-a048-7f2c35a55114">
+              <path d="M0 0 L4.5 4 L0 8" stroke-width="0.7px" stroke-dasharray="0" style="fill:none;stroke:black;" />
+            </marker>
+          </defs>
+          <path d="M249 1085 L249 1302" stroke-width="1.5px" stroke-linejoin="round" stroke-dasharray="2 5" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-198d7dfa-fa2c-49bf-abfb-393416306c91" display="block" class="djs-element djs-connection" data-element-id="198d7dfa-fa2c-49bf-abfb-393416306c91">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="5.5" refY="4" orient="auto" markerWidth="10" markerHeight="8" id="arrowAssociation198d7dfa-fa2c-49bf-abfb-393416306c91">
+              <path d="M0 0 L4.5 4 L0 8" stroke-width="0.7px" stroke-dasharray="0" style="fill:none;stroke:black;" />
+            </marker>
+          </defs>
+          <path d="M635 929 L492 929 C492 929 486 929 486 935 L486 1005" stroke-width="1.5px" stroke-linejoin="round" stroke-dasharray="2 5" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(-16, -16)" class="djs-group" xmlns="http://www.w3.org/2000/svg">
+    <image x="904" y="1448" width="190" height="60" xlink:href="data:image/png;base64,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" opacity="0.4" />
+  </g>
+</svg>
